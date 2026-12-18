@@ -291,12 +291,21 @@ a {
     }
 } 
 
+@media (max-width: 1536px) {
+    .filter{
+        
+        margin-top: 17vw;
+        
+    }
+} 
  @media (max-width: 1200px) {
     .filter{
       margin-top: 15vw;
         
     }
 } 
+
+
 
     @media (max-width: 768px) {
     .filter{
@@ -434,6 +443,14 @@ a {
         
     }
 }
+
+@media (max-width: 1536px) {
+    .products-grid{
+    gap: 40px;
+        
+    }
+} 
+
     @media (max-width: 1200px) {
     .products-grid{
     gap: 167px;
@@ -838,18 +855,27 @@ a {
     background-color: #886AF5;
     font-size: 15px;
 } 
-    @media (max-width: 1200px) {
-    .news-news{
-     margin-left: 9vw;
-     font-size: 10px;
-    }
-}
 
 @media (max-width: 1920px) {
     .news-news{
     margin-left: 11vw;
 
         
+    }
+}
+
+@media (max-width: 1536px) {
+    .news-news{
+    margin-left: 14vw;
+        
+    }
+} 
+
+
+    @media (max-width: 1200px) {
+    .news-news{
+     margin-left: 15vw;
+     font-size: 10px;
     }
 }
 
@@ -1121,6 +1147,16 @@ margin-left: 250px;
         margin-left: 500px;
     }
 }
+
+@media (max-width: 1536px) {
+    .about-img {
+        margin-left: 290px;
+        
+    }
+} 
+
+
+
      @media (max-width: 1200px) {
     .about-img {
         height: 240px;
@@ -1194,6 +1230,14 @@ margin-left: 250px;
         
     }
 }
+
+@media (max-width: 1536px) {
+    .hit-hit{
+    margin-left: 16vw;
+        
+    }
+} 
+
     @media (max-width: 1200px) {
     .hit-hit{
      margin-left: 17vw;

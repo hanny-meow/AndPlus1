@@ -251,16 +251,28 @@ a {
 @media (max-width: 1920px) {
     .filter{
         
-        margin-top: 12vw;
-        height: 90px;
+        margin-top: 11vw;
+        
     }
 } 
+
+@media (max-width: 1536px) {
+    .filter{
+        
+        margin-top: 10vw;
+        
+    }
+} 
+
+
     @media (max-width: 1200px) {
     .filter{
         margin-top: 80px;
         height: 70px;
     }
 } 
+
+
     @media (max-width: 768px) {
     .filter{
         
@@ -394,6 +406,12 @@ a {
         
     }
 }
+@media (max-width: 1920px) {
+    .products-grid{
+    gap: 40px;
+        
+    }
+} 
     @media (max-width: 1200px) {
     .products-grid{
     display: grid;
@@ -858,6 +876,13 @@ footer{
         
     }
 }
+@media (max-width: 1536px) {
+    .hit-hit{
+    margin-left: 16vw;
+        
+    }
+} 
+
 
     @media (max-width: 1200px) {
     .hit-hit{
